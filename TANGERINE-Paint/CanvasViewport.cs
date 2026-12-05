@@ -34,6 +34,7 @@ internal sealed class CanvasViewport : Grid
     private (Point Start, double Left, double Top, MouseButton Button)? _drag;
     private double _scale = 1, _lastHaloStop = double.NaN;
     private Size? _navigatorChosenSize;
+    private bool _actualPixels, _resizeQueued;
     private bool _fit = true, _updating, _viewPending, _viewWorking, _overviewWorking, _dragNavigator;
     private int _document, _viewVersion;
     private CancellationTokenSource? _viewWork, _overviewWork;
@@ -62,10 +63,10 @@ internal sealed class CanvasViewport : Grid
         controls.Children.Add(Command("＋", LanguageManager.Get("ZoomIn"), () => Zoom(1.25)));
         controls.Children.Add(_percent);
         controls.Children.Add(Command(LanguageManager.Get("FitWindow"), LanguageManager.Get("FitWindow"), Fit));
-        controls.Children.Add(Command("100%", LanguageManager.Get("ActualPixels"), () => { _fit = false; SetScale(1, null); }));
+        controls.Children.Add(Command("100%", LanguageManager.Get("ActualPixels"), ActualPixels));
         System.Windows.Automation.AutomationProperties.SetName(_slider, LanguageManager.Get("ZoomLevel"));
         Children.Add(root);
-        _scroll.SizeChanged += (_, _) => { ApplyNavigatorSize(false); double min = Minimum(); if (_fit || _scale < min) SetScale(min, null); else UpdateView(); };
+        _scroll.SizeChanged += (_, _) => QueueResize();
         _scroll.ScrollChanged += (_, _) => UpdateView();
         _scroll.PreviewMouseWheel += Wheel;
         _scroll.PreviewMouseDown += PanStart; _scroll.PreviewMouseMove += PanMove; _scroll.PreviewMouseUp += PanEnd;
@@ -82,7 +83,7 @@ internal sealed class CanvasViewport : Grid
             e.Handled = true;
         };
         _navigatorLimitTimer.Tick += (_, _) => ClearNavigatorLimit();
-        _slider.ValueChanged += (_, _) => { if (!_updating) { _fit = false; SetScale(Minimum() * Math.Pow(32 / Minimum(), _slider.Value), null); } };
+        _slider.ValueChanged += (_, _) => { if (!_updating) { _actualPixels = _fit = false; double min = Minimum(); SetScale(min * Math.Pow(Maximum(min) / min, _slider.Value), null); } };
         _renderTimer.Tick += RenderTick; _overviewTimer.Tick += OverviewTick;
         Unloaded += (_, _) => { EndPan(); ClearNavigatorLimit(); _viewWork?.Cancel(); _overviewWork?.Cancel(); _renderTimer.Stop(); _overviewTimer.Stop(); };
     }
@@ -101,21 +102,44 @@ internal sealed class CanvasViewport : Grid
         if (image is null) { UpdateNavigatorVisibility(); UpdateCursor(); EndPan(); return; }
         if (changedDocument)
         {
-            _fit = true; ApplyNavigatorSize(false); SetScale(Minimum(), null);
+            _actualPixels = false; _fit = true; ApplyNavigatorSize(false); SetScale(Minimum(), null);
             _scroll.ScrollToHorizontalOffset(0); _scroll.ScrollToVerticalOffset(0);
         }
         UpdateCursor();
         if (altered || changedDocument) { QueueView(); if (!_overviewWorking) _overviewTimer.Start(); }
     }
-    private double Minimum() => _image is { } image ? Math.Min(1, Math.Max(1e-10, Math.Min(
-        Math.Max(1, _scroll.ActualWidth - SystemParameters.VerticalScrollBarWidth) / image.Width,
-        Math.Max(1, _scroll.ActualHeight - SystemParameters.HorizontalScrollBarHeight) / image.Height))) : 1;
+    private void QueueResize()
+    {
+        if (_resizeQueued) return;
+        _resizeQueued = true;
+        // A maximize/restore changes the ScrollViewer during layout. Read its settled size.
+        Dispatcher.BeginInvoke(DispatcherPriority.Loaded, () =>
+        {
+            _resizeQueued = false;
+            if (!IsLoaded || _image is null) return;
+            ApplyNavigatorSize(false);
+            var fit = Minimum();
+            if (_fit || !_actualPixels && _scale < fit) SetScale(fit, null);
+            else { UpdateZoomControls(); UpdateView(); }
+        });
+    }
+    private double Minimum() => _image is { } image ? Math.Max(1e-10, Math.Min(
+        Math.Max(1, _scroll.ActualWidth) / image.Width,
+        Math.Max(1, _scroll.ActualHeight) / image.Height)) : 1;
+    private static double Maximum(double fit) => Math.Max(32, fit);
     internal double ZoomScale => _scale;
     internal bool HasOverview => _thumb.Source is not null;
     internal bool NavigatorVisible => _navBorder.Visibility == Visibility.Visible;
     internal double HorizontalOffset => _scroll.HorizontalOffset;
-    internal void Zoom(double delta, Point? anchor = null) { _fit = false; SetScale(_scale * delta, anchor); }
-    internal void Fit() { _fit = true; SetScale(Minimum(), null); }
+    internal void Zoom(double delta, Point? anchor = null)
+    {
+        _fit = false;
+        var next = _scale * delta;
+        if (next >= Minimum()) _actualPixels = false;
+        SetScale(next, anchor);
+    }
+    internal void Fit() { _actualPixels = false; _fit = true; SetScale(Minimum(), null); }
+    internal void ActualPixels() { _actualPixels = true; _fit = false; SetScale(1, null); }
     private void SetScale(double zoom, Point? anchor)
     {
         if (_image is not { } image) return;
@@ -123,21 +147,25 @@ internal sealed class CanvasViewport : Grid
         var sourceX = (_scroll.HorizontalOffset + where.X) / _scale;
         var sourceY = (_scroll.VerticalOffset + where.Y) / _scale;
         var minimum = Minimum();
-        _scale = Math.Clamp(zoom, minimum, 32);
-        if (_scale <= minimum * 1.00001) _fit = true;
+        _scale = Math.Clamp(zoom, _actualPixels ? Math.Min(1, minimum) : minimum, Maximum(minimum));
+        if (!_actualPixels && _scale <= minimum * 1.00001) _fit = true;
         _surface.Width = _preview.Width = image.Width * _scale;
         _surface.Height = _preview.Height = image.Height * _scale;
         PlaceRegion();
         if (IsLoaded) _scroll.UpdateLayout();
         _scroll.ScrollToHorizontalOffset(sourceX * _scale - where.X); _scroll.ScrollToVerticalOffset(sourceY * _scale - where.Y);
+        UpdateZoomControls(); UpdateCursor(); UpdateView();
+    }
+    private void UpdateZoomControls()
+    {
+        double min = Minimum(), max = Maximum(min);
         _updating = true;
         try
         {
-            _slider.Value = Math.Clamp(Math.Log(_scale / Minimum()) / Math.Log(32 / Minimum()), 0, 1);
+            _slider.Value = max > min ? Math.Clamp(Math.Log(_scale / min) / Math.Log(max / min), 0, 1) : 0;
             _percent.Text = (_scale * 100).ToString(_scale < .05 ? "0.00" : "0.#", CultureInfo.InvariantCulture) + "%";
         }
         finally { _updating = false; }
-        UpdateCursor(); UpdateNavigatorVisibility(); UpdateView();
     }
     private void PlaceRegion()
     {

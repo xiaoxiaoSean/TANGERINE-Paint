@@ -242,6 +242,7 @@ internal static class Program
     private static async Task Run()
     {
         TestLocalization();
+        await TestFitAcrossWindowStates();
         TestRasterAndFile();
         await TestImageExport();
         var paint = new PaintSession(Dispatcher.CurrentDispatcher);
@@ -471,6 +472,41 @@ internal static class Program
             var bmp = BitmapDecoder.Create(stream, BitmapCreateOptions.PreservePixelFormat, BitmapCacheOption.OnDemand).Frames[0];
             Check(bmp.PixelWidth == width && bmp.PixelHeight == height, "verified exported width and height");
         }
+    }
+
+    private static async Task TestFitAcrossWindowStates()
+    {
+        var viewport = new CanvasViewport();
+        var window = new Window { Width = 420, Height = 310, Left = 40, Top = 40, ShowActivated = false, ShowInTaskbar = false, Content = viewport };
+        window.Show();
+        try
+        {
+            var image = PaintImage.Blank(320, 180);
+            viewport.SetImage(image, null, true);
+            async Task Settle()
+            {
+                await Task.Delay(180);
+                await Dispatcher.Yield(DispatcherPriority.ApplicationIdle);
+            }
+            await Settle();
+            double normal = viewport.ZoomScale;
+            Check(normal > 1 && !viewport.NavigatorVisible, "fit enlarges a small canvas instead of capping at 100%");
+            window.WindowState = WindowState.Maximized;
+            await Settle();
+            double maximized = viewport.ZoomScale;
+            Check(maximized > normal * 1.12 && !viewport.NavigatorVisible, "maximize refits both canvas axes and keeps the thumbnail hidden");
+            window.WindowState = WindowState.Normal;
+            await Settle();
+            Check(Math.Abs(viewport.ZoomScale - normal) < .005, "restoring window recalculates original fit scale");
+            viewport.ActualPixels();
+            window.WindowState = WindowState.Maximized;
+            await Settle();
+            Check(viewport.ZoomScale == 1, "explicit actual-pixel scale remains 100% after maximizing");
+            viewport.Fit();
+            Check(Math.Abs(viewport.ZoomScale - maximized) < .005, "fit can be selected again after 100% mode");
+            Console.WriteLine("PASS canvas auto-fit across maximize/restore and explicit 100% zoom");
+        }
+        finally { window.Close(); }
     }
 
     private static async Task TestViewportWhileDrawing(McpClient client, PaintSession paint)
