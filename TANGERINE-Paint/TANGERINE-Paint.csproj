@@ -1,12 +1,22 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
+    <Version>1.0.0</Version>
+    <Product>TANGERINE Paint</Product>
+    <ApplicationIcon>Assets\TPAINT.ico</ApplicationIcon>
     <TargetFramework>net10.0-windows</TargetFramework>
     <RootNamespace>TANGERINE_Paint</RootNamespace>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <UseWPF>true</UseWPF>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
   </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="..\TPAINT.png" Link="Assets\TPAINT.png" />
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="ModelContextProtocol.AspNetCore" Version="2.4.1" />
+  </ItemGroup>
 
 </Project>

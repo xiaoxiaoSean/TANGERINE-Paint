@@ -1,3 +1,6 @@
 <Solution>
+  <Folder Name="/tests/">
+    <Project Path="tests/Tangerine.Paint.Smoke/Tangerine.Paint.Smoke.csproj" />
+  </Folder>
   <Project Path="TANGERINE-Paint/TANGERINE-Paint.csproj" />
 </Solution>

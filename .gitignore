@@ -361,3 +361,7 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+# Local TANGERINE Paint publish outputs
+/out/
+!/TANGERINE-Paint/Properties/PublishProfiles/release-sc.pubxml
+!/TANGERINE-Paint/Properties/PublishProfiles/release-fd.pubxml

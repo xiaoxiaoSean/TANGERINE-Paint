@@ -1,0 +1,532 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="ActivityCreating" xml:space="preserve">
+    <value>Creating project</value>
+  </data>
+  <data name="ActivityDrawing" xml:space="preserve">
+    <value>Painting</value>
+  </data>
+  <data name="ActivityDrawingWith" xml:space="preserve">
+    <value>Painting with {0}</value>
+  </data>
+  <data name="ActivityExporting" xml:space="preserve">
+    <value>Exporting image</value>
+  </data>
+  <data name="ActivityFinished" xml:space="preserve">
+    <value>Painting task complete</value>
+  </data>
+  <data name="ActivityNoTool" xml:space="preserve">
+    <value>No tool held</value>
+  </data>
+  <data name="ActivityProjectFile" xml:space="preserve">
+    <value>Working with project files</value>
+  </data>
+  <data name="ActivitySaving" xml:space="preserve">
+    <value>Saving project</value>
+  </data>
+  <data name="ActivityUsingTool" xml:space="preserve">
+    <value>Using {0}</value>
+  </data>
+  <data name="ActualPixels" xml:space="preserve">
+    <value>Actual pixel size</value>
+  </data>
+  <data name="AddressCopied" xml:space="preserve">
+    <value>Address copied.</value>
+  </data>
+  <data name="AddressLabel" xml:space="preserve">
+    <value>Connection address</value>
+  </data>
+  <data name="AllowOverwrite" xml:space="preserve">
+    <value>Allow MCP to request replacement of other files with the same name</value>
+  </data>
+  <data name="AssociationDescription" xml:space="preserve">
+    <value>Open and edit TPP paintings with TANGERINE Paint.</value>
+  </data>
+  <data name="AssociationProjectType" xml:space="preserve">
+    <value>TANGERINE Paint project</value>
+  </data>
+  <data name="AssociationStatus" xml:space="preserve">
+    <value>.tpp: {0}
+Current default app: {1}</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="CannotRememberPort" xml:space="preserve">
+    <value>The server started, but the port could not be saved: </value>
+  </data>
+  <data name="ChooseSaveLocation" xml:space="preserve">
+    <value>Choose save location…</value>
+  </data>
+  <data name="ChooseWorkspace" xml:space="preserve">
+    <value>Choose workspace…</value>
+  </data>
+  <data name="ClipboardUnavailable" xml:space="preserve">
+    <value>Could not access the clipboard. Copy the address manually.</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="CompressionLabel" xml:space="preserve">
+    <value>TIFF _compression</value>
+  </data>
+  <data name="CopyAddress" xml:space="preserve">
+    <value>Copy address</value>
+  </data>
+  <data name="Create" xml:space="preserve">
+    <value>Create</value>
+  </data>
+  <data name="DefaultAppsSettings" xml:space="preserve">
+    <value>Default app settings</value>
+  </data>
+  <data name="DefaultNotSet" xml:space="preserve">
+    <value>Not set</value>
+  </data>
+  <data name="Discard" xml:space="preserve">
+    <value>Don't save</value>
+  </data>
+  <data name="DpiLabel" xml:space="preserve">
+    <value>_DPI (print size only)</value>
+  </data>
+  <data name="DpiRange" xml:space="preserve">
+    <value>DPI must be between 1 and 1200.</value>
+  </data>
+  <data name="EnterIntegers" xml:space="preserve">
+    <value>Enter whole numbers for these settings.</value>
+  </data>
+  <data name="ExitFailed" xml:space="preserve">
+    <value>Could not exit</value>
+  </data>
+  <data name="ExportCannotOverwriteProject" xml:space="preserve">
+    <value>The export cannot replace the current project file. Choose a different location.</value>
+  </data>
+  <data name="ExportDescription" xml:space="preserve">
+    <value>Export the current canvas without the tool cursor or changes to the TPP project.</value>
+  </data>
+  <data name="ExportExtensionRequired" xml:space="preserve">
+    <value>Choose an extension that matches {0}.</value>
+  </data>
+  <data name="ExportFailed" xml:space="preserve">
+    <value>Image export failed</value>
+  </data>
+  <data name="ExportFileTooLarge" xml:space="preserve">
+    <value>The image exceeds this format’s approximate 4 GiB file limit. Choose another format or change the dimensions.</value>
+  </data>
+  <data name="ExportImage" xml:space="preserve">
+    <value>Export image</value>
+  </data>
+  <data name="ExportMenu" xml:space="preserve">
+    <value>Export image…</value>
+  </data>
+  <data name="ExportRowTooWide" xml:space="preserve">
+    <value>A single image row exceeds the encoder’s byte limit.</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>File</value>
+  </data>
+  <data name="FitWindow" xml:space="preserve">
+    <value>Fit to window</value>
+  </data>
+  <data name="FollowSystem" xml:space="preserve">
+    <value>Use system language</value>
+  </data>
+  <data name="FormatBmp" xml:space="preserve">
+    <value>BMP image (*.bmp)</value>
+  </data>
+  <data name="FormatJpeg" xml:space="preserve">
+    <value>JPEG image (*.jpg, *.jpeg)</value>
+  </data>
+  <data name="FormatLabel" xml:space="preserve">
+    <value>_Format</value>
+  </data>
+  <data name="FormatPng" xml:space="preserve">
+    <value>PNG image (*.png)</value>
+  </data>
+  <data name="FormatTiff" xml:space="preserve">
+    <value>TIFF image (*.tif, *.tiff)</value>
+  </data>
+  <data name="HeightLabel" xml:space="preserve">
+    <value>_Height</value>
+  </data>
+  <data name="HeightPixelsLabel" xml:space="preserve">
+    <value>_Height (pixels)</value>
+  </data>
+  <data name="ImageExtensionMismatch" xml:space="preserve">
+    <value>The file extension does not match the export format.</value>
+  </data>
+  <data name="InvalidCanvasSize" xml:space="preserve">
+    <value>Enter a valid whole-number width and height.</value>
+  </data>
+  <data name="InvalidImageFormat" xml:space="preserve">
+    <value>Select a valid image format.</value>
+  </data>
+  <data name="InvalidTiffCompression" xml:space="preserve">
+    <value>Select a valid TIFF compression method.</value>
+  </data>
+  <data name="JpegQualityRange" xml:space="preserve">
+    <value>JPEG quality must be between 1 and 100.</value>
+  </data>
+  <data name="JpegSizeLimit" xml:space="preserve">
+    <value>JPEG dimensions must not exceed 65,535 pixels per side.</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="LanguageRestart" xml:space="preserve">
+    <value>Language preference saved. Restart TANGERINE Paint to apply it.</value>
+  </data>
+  <data name="LanguageSaveFailed" xml:space="preserve">
+    <value>Could not save language preference</value>
+  </data>
+  <data name="LockAspect" xml:space="preserve">
+    <value>Lock original aspect ratio</value>
+  </data>
+  <data name="Lzw" xml:space="preserve">
+    <value>LZW (lossless)</value>
+  </data>
+  <data name="McpChangingState" xml:space="preserve">
+    <value>Changing server state…</value>
+  </data>
+  <data name="McpNotRunning" xml:space="preserve">
+    <value>Not running</value>
+  </data>
+  <data name="McpRunning" xml:space="preserve">
+    <value>Running</value>
+  </data>
+  <data name="McpSettings" xml:space="preserve">
+    <value>MCP server settings</value>
+  </data>
+  <data name="McpSettingsDescription" xml:space="preserve">
+    <value>Only local clients can connect. Add this address to an MCP client that supports Streamable HTTP.</value>
+  </data>
+  <data name="McpStartFailed" xml:space="preserve">
+    <value>Could not start the server: </value>
+  </data>
+  <data name="McpStarting" xml:space="preserve">
+    <value>Starting…</value>
+  </data>
+  <data name="McpStopFailed" xml:space="preserve">
+    <value>Could not stop the MCP listener</value>
+  </data>
+  <data name="McpStopped" xml:space="preserve">
+    <value>MCP server stopped</value>
+  </data>
+  <data name="NavigatorMax" xml:space="preserve">
+    <value>Thumbnail is at its maximum size</value>
+  </data>
+  <data name="NavigatorMin" xml:space="preserve">
+    <value>Thumbnail is at its minimum size</value>
+  </data>
+  <data name="NavigatorResize" xml:space="preserve">
+    <value>Resize thumbnail</value>
+  </data>
+  <data name="NavigatorResizeHint" xml:space="preserve">
+    <value>Drag to resize the thumbnail, or use Ctrl+mouse wheel</value>
+  </data>
+  <data name="NewProject" xml:space="preserve">
+    <value>New TPP project</value>
+  </data>
+  <data name="NewProjectDescription" xml:space="preserve">
+    <value>Choose a preset or enter positive pixel dimensions.</value>
+  </data>
+  <data name="NoCanvas" xml:space="preserve">
+    <value>No canvas loaded</value>
+  </data>
+  <data name="NoCanvasHint" xml:space="preserve">
+    <value>Use the File menu to create a project or open a .tpp file.</value>
+  </data>
+  <data name="NoCompression" xml:space="preserve">
+    <value>Uncompressed</value>
+  </data>
+  <data name="NotAuthorized" xml:space="preserve">
+    <value>Not authorized</value>
+  </data>
+  <data name="NotRegistered" xml:space="preserve">
+    <value>Not registered</value>
+  </data>
+  <data name="OpenProject" xml:space="preserve">
+    <value>Open TPP file…</value>
+  </data>
+  <data name="OperationFailedPrefix" xml:space="preserve">
+    <value>Operation failed: </value>
+  </data>
+  <data name="PngChecksum" xml:space="preserve">
+    <value>The PNG checksum failed.</value>
+  </data>
+  <data name="PngDimensions" xml:space="preserve">
+    <value>The PNG dimensions do not match.</value>
+  </data>
+  <data name="PngLength" xml:space="preserve">
+    <value>The PNG length is invalid.</value>
+  </data>
+  <data name="PortLabel" xml:space="preserve">
+    <value>Listening _port</value>
+  </data>
+  <data name="PortRange" xml:space="preserve">
+    <value>The port must be a whole number between 1 and 65,535.</value>
+  </data>
+  <data name="PositiveSize" xml:space="preserve">
+    <value>Width and height must be positive integers.</value>
+  </data>
+  <data name="Preset1080Landscape" xml:space="preserve">
+    <value>1080p landscape</value>
+  </data>
+  <data name="Preset1080Portrait" xml:space="preserve">
+    <value>1080p portrait</value>
+  </data>
+  <data name="Preset16K" xml:space="preserve">
+    <value>16K landscape</value>
+  </data>
+  <data name="Preset4K" xml:space="preserve">
+    <value>4K landscape</value>
+  </data>
+  <data name="Preset8K" xml:space="preserve">
+    <value>8K landscape</value>
+  </data>
+  <data name="PresetHint" xml:space="preserve">
+    <value>You can edit the dimensions after choosing a preset</value>
+  </data>
+  <data name="ProjectExtensionRequired" xml:space="preserve">
+    <value>The filename must end in .tpp.</value>
+  </data>
+  <data name="ProjectFileFailed" xml:space="preserve">
+    <value>Project file operation failed</value>
+  </data>
+  <data name="ProjectFilter" xml:space="preserve">
+    <value>TANGERINE Paint projects (*.tpp)|*.tpp</value>
+  </data>
+  <data name="QualityLabel" xml:space="preserve">
+    <value>JPEG _quality (1–100)</value>
+  </data>
+  <data name="RegisterHandler" xml:space="preserve">
+    <value>Register file handler</value>
+  </data>
+  <data name="Registered" xml:space="preserve">
+    <value>Registered</value>
+  </data>
+  <data name="RegisteredElsewhere" xml:space="preserve">
+    <value>Registered at a different location (register again to update)</value>
+  </data>
+  <data name="RegisteredHint" xml:space="preserve">
+    <value>Registered. To open files by double-clicking, select TANGERINE Paint in Default apps.</value>
+  </data>
+  <data name="RegistrationRemoved" xml:space="preserve">
+    <value>This app's file registration was removed.</value>
+  </data>
+  <data name="RemoveRegistration" xml:space="preserve">
+    <value>Unregister</value>
+  </data>
+  <data name="ReviewInstruction" xml:space="preserve">
+    <value>Look at the full canvas and representative crops, correct the artwork, and review the new revision. Put the tool down and call finish_paint_task only when satisfied with the composition, subject, colors, and details. Receiving a snapshot alone is not a review.</value>
+  </data>
+  <data name="RevokeWorkspace" xml:space="preserve">
+    <value>Revoke write access</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="SaveChanges" xml:space="preserve">
+    <value>Save changes?</value>
+  </data>
+  <data name="SaveExport" xml:space="preserve">
+    <value>Save exported image</value>
+  </data>
+  <data name="SaveProject" xml:space="preserve">
+    <value>Save TPP file</value>
+  </data>
+  <data name="SaveProjectAs" xml:space="preserve">
+    <value>Save TPP as…</value>
+  </data>
+  <data name="SaveTpp" xml:space="preserve">
+    <value>Save TPP</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="SizePresetLabel" xml:space="preserve">
+    <value>_Size preset</value>
+  </data>
+  <data name="StageCommit" xml:space="preserve">
+    <value>Committing</value>
+  </data>
+  <data name="StageEncode" xml:space="preserve">
+    <value>Encoding</value>
+  </data>
+  <data name="StagePixels" xml:space="preserve">
+    <value>Filling pixels</value>
+  </data>
+  <data name="StagePrepare" xml:space="preserve">
+    <value>Preparing</value>
+  </data>
+  <data name="StageTiles" xml:space="preserve">
+    <value>Processing tiles</value>
+  </data>
+  <data name="StageWrite" xml:space="preserve">
+    <value>Writing tiles</value>
+  </data>
+  <data name="StartMcp" xml:space="preserve">
+    <value>Start MCP</value>
+  </data>
+  <data name="StatusAccessible" xml:space="preserve">
+    <value>Current AI and MCP status</value>
+  </data>
+  <data name="StopCurrentServer" xml:space="preserve">
+    <value>Stop the current server first.</value>
+  </data>
+  <data name="StopMcp" xml:space="preserve">
+    <value>Stop MCP server now</value>
+  </data>
+  <data name="SwitchDefaultBeforeRemoving" xml:space="preserve">
+    <value>Choose a different default app for .tpp in Windows Settings before unregistering.</value>
+  </data>
+  <data name="SystemHelp" xml:space="preserve">
+    <value>Manage how .tpp files open for this Windows user. Default apps are selected in Windows Settings.</value>
+  </data>
+  <data name="SystemOperations" xml:space="preserve">
+    <value>System operations</value>
+  </data>
+  <data name="ToolBucket" xml:space="preserve">
+    <value>Fill bucket</value>
+  </data>
+  <data name="ToolCharcoal" xml:space="preserve">
+    <value>Charcoal</value>
+  </data>
+  <data name="ToolEllipse" xml:space="preserve">
+    <value>Ellipse</value>
+  </data>
+  <data name="ToolEraser" xml:space="preserve">
+    <value>Eraser</value>
+  </data>
+  <data name="ToolInkPen" xml:space="preserve">
+    <value>Ink pen</value>
+  </data>
+  <data name="ToolLine" xml:space="preserve">
+    <value>Line</value>
+  </data>
+  <data name="ToolMarker" xml:space="preserve">
+    <value>Marker</value>
+  </data>
+  <data name="ToolOilBrush" xml:space="preserve">
+    <value>Oil brush</value>
+  </data>
+  <data name="ToolPencil" xml:space="preserve">
+    <value>Pencil</value>
+  </data>
+  <data name="ToolRectangle" xml:space="preserve">
+    <value>Rectangle</value>
+  </data>
+  <data name="ToolWatercolor" xml:space="preserve">
+    <value>Watercolor brush</value>
+  </data>
+  <data name="TppCorruptTile" xml:space="preserve">
+    <value>A TPP tile is corrupt.</value>
+  </data>
+  <data name="TppDuplicateManifest" xml:space="preserve">
+    <value>The TPP archive contains a duplicate manifest.</value>
+  </data>
+  <data name="TppEntryCorrupt" xml:space="preserve">
+    <value>{0} is corrupt (size or checksum mismatch).</value>
+  </data>
+  <data name="TppEntrySize" xml:space="preserve">
+    <value>{0} has an invalid size.</value>
+  </data>
+  <data name="TppInvalidBackground" xml:space="preserve">
+    <value>The TPP background color is invalid.</value>
+  </data>
+  <data name="TppInvalidSize" xml:space="preserve">
+    <value>The TPP canvas dimensions are invalid.</value>
+  </data>
+  <data name="TppInvalidTileCoordinates" xml:space="preserve">
+    <value>The TPP contains an invalid or duplicate tile coordinate.</value>
+  </data>
+  <data name="TppInvalidTileSize" xml:space="preserve">
+    <value>A TPP tile has an invalid size.</value>
+  </data>
+  <data name="TppInvalidV1" xml:space="preserve">
+    <value>The TPP v1 manifest is invalid.</value>
+  </data>
+  <data name="TppMissingEntry" xml:space="preserve">
+    <value>The TPP project is missing {0}.</value>
+  </data>
+  <data name="TppMissingPng" xml:space="preserve">
+    <value>The TPP project is missing canvas.png.</value>
+  </data>
+  <data name="TppPngMismatch" xml:space="preserve">
+    <value>The PNG format or dimensions do not match the TPP manifest.</value>
+  </data>
+  <data name="TppUnsupported" xml:space="preserve">
+    <value>This TPP version is not supported.</value>
+  </data>
+  <data name="UnloadProject" xml:space="preserve">
+    <value>Close TPP project</value>
+  </data>
+  <data name="UnsavedDescription" xml:space="preserve">
+    <value>The canvas has unsaved changes. Save them to a TPP project or discard them.</value>
+  </data>
+  <data name="Untitled" xml:space="preserve">
+    <value>Untitled</value>
+  </data>
+  <data name="WaitForFileOperation" xml:space="preserve">
+    <value>Wait for the current file operation before changing permissions.</value>
+  </data>
+  <data name="WicEncodeFailed" xml:space="preserve">
+    <value>The Windows image encoder could not write this format or size (0x{0:X8}).</value>
+  </data>
+  <data name="WicNoRgb" xml:space="preserve">
+    <value>The Windows encoder does not support 24-bit color output.</value>
+  </data>
+  <data name="WidthLabel" xml:space="preserve">
+    <value>_Width</value>
+  </data>
+  <data name="WidthPixelsLabel" xml:space="preserve">
+    <value>_Width (pixels)</value>
+  </data>
+  <data name="WorkspaceDisplay" xml:space="preserve">
+    <value>MCP file workspace: {0}</value>
+  </data>
+  <data name="WorkspacePickerTitle" xml:space="preserve">
+    <value>Choose a folder that MCP may write to</value>
+  </data>
+  <data name="WorkspaceUpdated" xml:space="preserve">
+    <value>MCP file permissions updated.</value>
+  </data>
+  <data name="ZoomIn" xml:space="preserve">
+    <value>Zoom in</value>
+  </data>
+  <data name="ZoomLevel" xml:space="preserve">
+    <value>Canvas zoom level</value>
+  </data>
+  <data name="ZoomOut" xml:space="preserve">
+    <value>Zoom out</value>
+  </data>
+  <data name="About" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="AboutThanks" xml:space="preserve">
+    <value>Thanks to all contributors</value>
+  </data>
+  <data name="AboutFounder" xml:space="preserve">
+    <value>Founder: {0}</value>
+  </data>
+  <data name="AboutVersion" xml:space="preserve">
+    <value>Version: {0}</value>
+  </data>
+  <data name="AboutProjectLink" xml:space="preserve">
+    <value>Project: </value>
+  </data>
+  <data name="AboutLinkFailed" xml:space="preserve">
+    <value>Could not open the project page</value>
+  </data>
+</root>

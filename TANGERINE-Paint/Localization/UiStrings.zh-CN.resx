@@ -1,0 +1,532 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="ActivityCreating" xml:space="preserve">
+    <value>正在新建项目</value>
+  </data>
+  <data name="ActivityDrawing" xml:space="preserve">
+    <value>正在绘制</value>
+  </data>
+  <data name="ActivityDrawingWith" xml:space="preserve">
+    <value>正在用{0}绘制</value>
+  </data>
+  <data name="ActivityExporting" xml:space="preserve">
+    <value>正在导出图像</value>
+  </data>
+  <data name="ActivityFinished" xml:space="preserve">
+    <value>绘画任务已完成</value>
+  </data>
+  <data name="ActivityNoTool" xml:space="preserve">
+    <value>未持有工具</value>
+  </data>
+  <data name="ActivityProjectFile" xml:space="preserve">
+    <value>正在处理项目文件</value>
+  </data>
+  <data name="ActivitySaving" xml:space="preserve">
+    <value>正在保存项目</value>
+  </data>
+  <data name="ActivityUsingTool" xml:space="preserve">
+    <value>正在使用{0}</value>
+  </data>
+  <data name="ActualPixels" xml:space="preserve">
+    <value>实际像素尺寸</value>
+  </data>
+  <data name="AddressCopied" xml:space="preserve">
+    <value>地址已复制。</value>
+  </data>
+  <data name="AddressLabel" xml:space="preserve">
+    <value>连接地址</value>
+  </data>
+  <data name="AllowOverwrite" xml:space="preserve">
+    <value>允许 MCP 请求覆盖不同的同名文件</value>
+  </data>
+  <data name="AssociationDescription" xml:space="preserve">
+    <value>使用 TANGERINE Paint 打开和编辑 TPP 绘画项目。</value>
+  </data>
+  <data name="AssociationProjectType" xml:space="preserve">
+    <value>TANGERINE Paint 项目</value>
+  </data>
+  <data name="AssociationStatus" xml:space="preserve">
+    <value>.tpp：{0}
+有效默认应用：{1}</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="CannotRememberPort" xml:space="preserve">
+    <value>服务器已启动，但无法记住端口：</value>
+  </data>
+  <data name="ChooseSaveLocation" xml:space="preserve">
+    <value>选择保存位置…</value>
+  </data>
+  <data name="ChooseWorkspace" xml:space="preserve">
+    <value>选择工作目录…</value>
+  </data>
+  <data name="ClipboardUnavailable" xml:space="preserve">
+    <value>无法访问剪贴板，请手动复制地址。</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="CompressionLabel" xml:space="preserve">
+    <value>TIFF 压缩方式 (_C)</value>
+  </data>
+  <data name="CopyAddress" xml:space="preserve">
+    <value>复制地址</value>
+  </data>
+  <data name="Create" xml:space="preserve">
+    <value>创建</value>
+  </data>
+  <data name="DefaultAppsSettings" xml:space="preserve">
+    <value>默认应用设置</value>
+  </data>
+  <data name="DefaultNotSet" xml:space="preserve">
+    <value>未设置</value>
+  </data>
+  <data name="Discard" xml:space="preserve">
+    <value>不保存</value>
+  </data>
+  <data name="DpiLabel" xml:space="preserve">
+    <value>分辨率（DPI，仅影响打印尺寸）(_D)</value>
+  </data>
+  <data name="DpiRange" xml:space="preserve">
+    <value>DPI 须在 1–1200 之间。</value>
+  </data>
+  <data name="EnterIntegers" xml:space="preserve">
+    <value>请输入整数参数。</value>
+  </data>
+  <data name="ExitFailed" xml:space="preserve">
+    <value>退出失败</value>
+  </data>
+  <data name="ExportCannotOverwriteProject" xml:space="preserve">
+    <value>不能将图像导出到当前项目文件，请另选位置。</value>
+  </data>
+  <data name="ExportDescription" xml:space="preserve">
+    <value>导出当前画板，不包含白色工具光标，也不会改变 TPP 项目。</value>
+  </data>
+  <data name="ExportExtensionRequired" xml:space="preserve">
+    <value>请选择与 {0} 对应的扩展名。</value>
+  </data>
+  <data name="ExportFailed" xml:space="preserve">
+    <value>导出图像失败</value>
+  </data>
+  <data name="ExportFileTooLarge" xml:space="preserve">
+    <value>图像超出此格式的约 4 GiB 文件上限，请选择其他格式或调整尺寸。</value>
+  </data>
+  <data name="ExportImage" xml:space="preserve">
+    <value>导出图像</value>
+  </data>
+  <data name="ExportMenu" xml:space="preserve">
+    <value>导出图像…</value>
+  </data>
+  <data name="ExportRowTooWide" xml:space="preserve">
+    <value>图像的一行超过编码器支持的字节数。</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="FitWindow" xml:space="preserve">
+    <value>适应窗口</value>
+  </data>
+  <data name="FollowSystem" xml:space="preserve">
+    <value>跟随系统</value>
+  </data>
+  <data name="FormatBmp" xml:space="preserve">
+    <value>BMP 位图 (*.bmp)</value>
+  </data>
+  <data name="FormatJpeg" xml:space="preserve">
+    <value>JPEG 图像 (*.jpg, *.jpeg)</value>
+  </data>
+  <data name="FormatLabel" xml:space="preserve">
+    <value>图像格式 (_F)</value>
+  </data>
+  <data name="FormatPng" xml:space="preserve">
+    <value>PNG 图像 (*.png)</value>
+  </data>
+  <data name="FormatTiff" xml:space="preserve">
+    <value>TIFF 图像 (*.tif, *.tiff)</value>
+  </data>
+  <data name="HeightLabel" xml:space="preserve">
+    <value>高度 (_H)</value>
+  </data>
+  <data name="HeightPixelsLabel" xml:space="preserve">
+    <value>高度（像素）(_H)</value>
+  </data>
+  <data name="ImageExtensionMismatch" xml:space="preserve">
+    <value>文件扩展名与导出格式不匹配。</value>
+  </data>
+  <data name="InvalidCanvasSize" xml:space="preserve">
+    <value>请输入有效的宽度和高度（整数）。</value>
+  </data>
+  <data name="InvalidImageFormat" xml:space="preserve">
+    <value>请选择有效的图像格式。</value>
+  </data>
+  <data name="InvalidTiffCompression" xml:space="preserve">
+    <value>请选择有效的 TIFF 压缩方式。</value>
+  </data>
+  <data name="JpegQualityRange" xml:space="preserve">
+    <value>JPEG 质量须在 1–100 之间。</value>
+  </data>
+  <data name="JpegSizeLimit" xml:space="preserve">
+    <value>JPEG 格式的边长不能超过 65,535 像素。</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>界面语言</value>
+  </data>
+  <data name="LanguageRestart" xml:space="preserve">
+    <value>已保存语言设置。重新启动 TANGERINE Paint 后生效。</value>
+  </data>
+  <data name="LanguageSaveFailed" xml:space="preserve">
+    <value>无法保存语言设置</value>
+  </data>
+  <data name="LockAspect" xml:space="preserve">
+    <value>锁定原画宽高比</value>
+  </data>
+  <data name="Lzw" xml:space="preserve">
+    <value>LZW（无损）</value>
+  </data>
+  <data name="McpChangingState" xml:space="preserve">
+    <value>正在切换服务器状态…</value>
+  </data>
+  <data name="McpNotRunning" xml:space="preserve">
+    <value>未运行</value>
+  </data>
+  <data name="McpRunning" xml:space="preserve">
+    <value>运行中</value>
+  </data>
+  <data name="McpSettings" xml:space="preserve">
+    <value>MCP 服务器设置</value>
+  </data>
+  <data name="McpSettingsDescription" xml:space="preserve">
+    <value>仅允许本机客户端连接。将连接地址添加到支持 Streamable HTTP 的 MCP 客户端。</value>
+  </data>
+  <data name="McpStartFailed" xml:space="preserve">
+    <value>启动失败：</value>
+  </data>
+  <data name="McpStarting" xml:space="preserve">
+    <value>正在启动…</value>
+  </data>
+  <data name="McpStopFailed" xml:space="preserve">
+    <value>关闭 MCP 监听时出错</value>
+  </data>
+  <data name="McpStopped" xml:space="preserve">
+    <value>MCP 服务器已停止</value>
+  </data>
+  <data name="NavigatorMax" xml:space="preserve">
+    <value>缩略图已达到最大尺寸</value>
+  </data>
+  <data name="NavigatorMin" xml:space="preserve">
+    <value>缩略图已达到最小尺寸</value>
+  </data>
+  <data name="NavigatorResize" xml:space="preserve">
+    <value>调整缩略图大小</value>
+  </data>
+  <data name="NavigatorResizeHint" xml:space="preserve">
+    <value>拖动调整缩略图大小，也可使用 Ctrl+滚轮</value>
+  </data>
+  <data name="NewProject" xml:space="preserve">
+    <value>新建 TPP 项目</value>
+  </data>
+  <data name="NewProjectDescription" xml:space="preserve">
+    <value>选择快捷尺寸，或输入任意有效的正整数像素尺寸。</value>
+  </data>
+  <data name="NoCanvas" xml:space="preserve">
+    <value>未加载画板</value>
+  </data>
+  <data name="NoCanvasHint" xml:space="preserve">
+    <value>从「文件」菜单新建项目，或打开一个 .tpp 文件。</value>
+  </data>
+  <data name="NoCompression" xml:space="preserve">
+    <value>不压缩</value>
+  </data>
+  <data name="NotAuthorized" xml:space="preserve">
+    <value>未授权</value>
+  </data>
+  <data name="NotRegistered" xml:space="preserve">
+    <value>未注册</value>
+  </data>
+  <data name="OpenProject" xml:space="preserve">
+    <value>打开 TPP 文件</value>
+  </data>
+  <data name="OperationFailedPrefix" xml:space="preserve">
+    <value>操作失败：</value>
+  </data>
+  <data name="PngChecksum" xml:space="preserve">
+    <value>PNG 校验失败。</value>
+  </data>
+  <data name="PngDimensions" xml:space="preserve">
+    <value>PNG 尺寸不符。</value>
+  </data>
+  <data name="PngLength" xml:space="preserve">
+    <value>PNG 长度无效。</value>
+  </data>
+  <data name="PortLabel" xml:space="preserve">
+    <value>监听端口 (_P)</value>
+  </data>
+  <data name="PortRange" xml:space="preserve">
+    <value>端口必须是 1–65535 之间的整数。</value>
+  </data>
+  <data name="PositiveSize" xml:space="preserve">
+    <value>宽度和高度必须是正整数。</value>
+  </data>
+  <data name="Preset1080Landscape" xml:space="preserve">
+    <value>1080p 横屏</value>
+  </data>
+  <data name="Preset1080Portrait" xml:space="preserve">
+    <value>1080p 竖屏</value>
+  </data>
+  <data name="Preset16K" xml:space="preserve">
+    <value>16K 横屏</value>
+  </data>
+  <data name="Preset4K" xml:space="preserve">
+    <value>4K 横屏</value>
+  </data>
+  <data name="Preset8K" xml:space="preserve">
+    <value>8K 横屏</value>
+  </data>
+  <data name="PresetHint" xml:space="preserve">
+    <value>选择后可继续修改宽高</value>
+  </data>
+  <data name="ProjectExtensionRequired" xml:space="preserve">
+    <value>文件扩展名必须是 .tpp。</value>
+  </data>
+  <data name="ProjectFileFailed" xml:space="preserve">
+    <value>项目文件操作失败</value>
+  </data>
+  <data name="ProjectFilter" xml:space="preserve">
+    <value>TANGERINE Paint 项目 (*.tpp)|*.tpp</value>
+  </data>
+  <data name="QualityLabel" xml:space="preserve">
+    <value>JPEG 质量（1–100）(_Q)</value>
+  </data>
+  <data name="RegisterHandler" xml:space="preserve">
+    <value>注册打开方式</value>
+  </data>
+  <data name="Registered" xml:space="preserve">
+    <value>已注册</value>
+  </data>
+  <data name="RegisteredElsewhere" xml:space="preserve">
+    <value>已注册（指向其他位置，可重新注册）</value>
+  </data>
+  <data name="RegisteredHint" xml:space="preserve">
+    <value>已注册。若要双击打开，请在默认应用设置中选用 TANGERINE Paint。</value>
+  </data>
+  <data name="RegistrationRemoved" xml:space="preserve">
+    <value>已解除本应用的注册。</value>
+  </data>
+  <data name="RemoveRegistration" xml:space="preserve">
+    <value>解除注册</value>
+  </data>
+  <data name="ReviewInstruction" xml:space="preserve">
+    <value>先看整图，再查看有代表性的局部；找出问题，返修后重新检查最新修订。直到你认为构图、主体、色调和细节都不必再改，才放下工具并调用 finish_paint_task。不要把快照请求成功当作画面验收。</value>
+  </data>
+  <data name="RevokeWorkspace" xml:space="preserve">
+    <value>撤销写入权限</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="SaveChanges" xml:space="preserve">
+    <value>保存更改？</value>
+  </data>
+  <data name="SaveExport" xml:space="preserve">
+    <value>保存导出图像</value>
+  </data>
+  <data name="SaveProject" xml:space="preserve">
+    <value>保存 TPP 文件</value>
+  </data>
+  <data name="SaveProjectAs" xml:space="preserve">
+    <value>TPP 另存为</value>
+  </data>
+  <data name="SaveTpp" xml:space="preserve">
+    <value>保存 TPP</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="SizePresetLabel" xml:space="preserve">
+    <value>快捷尺寸 (_S)</value>
+  </data>
+  <data name="StageCommit" xml:space="preserve">
+    <value>提交</value>
+  </data>
+  <data name="StageEncode" xml:space="preserve">
+    <value>编码</value>
+  </data>
+  <data name="StagePixels" xml:space="preserve">
+    <value>填充像素</value>
+  </data>
+  <data name="StagePrepare" xml:space="preserve">
+    <value>准备</value>
+  </data>
+  <data name="StageTiles" xml:space="preserve">
+    <value>处理图块</value>
+  </data>
+  <data name="StageWrite" xml:space="preserve">
+    <value>写入图块</value>
+  </data>
+  <data name="StartMcp" xml:space="preserve">
+    <value>启动 MCP</value>
+  </data>
+  <data name="StatusAccessible" xml:space="preserve">
+    <value>AI 与 MCP 当前状态</value>
+  </data>
+  <data name="StopCurrentServer" xml:space="preserve">
+    <value>请先停止当前服务器。</value>
+  </data>
+  <data name="StopMcp" xml:space="preserve">
+    <value>立即停止 MCP 服务器</value>
+  </data>
+  <data name="SwitchDefaultBeforeRemoving" xml:space="preserve">
+    <value>请先打开 Windows 默认应用设置，把 .tpp 改为其他应用，再解除注册。</value>
+  </data>
+  <data name="SystemHelp" xml:space="preserve">
+    <value>管理当前 Windows 用户的 .tpp 文件打开方式。默认应用只能在 Windows 设置中选择。</value>
+  </data>
+  <data name="SystemOperations" xml:space="preserve">
+    <value>系统操作</value>
+  </data>
+  <data name="ToolBucket" xml:space="preserve">
+    <value>油漆桶</value>
+  </data>
+  <data name="ToolCharcoal" xml:space="preserve">
+    <value>炭笔</value>
+  </data>
+  <data name="ToolEllipse" xml:space="preserve">
+    <value>椭圆</value>
+  </data>
+  <data name="ToolEraser" xml:space="preserve">
+    <value>橡皮</value>
+  </data>
+  <data name="ToolInkPen" xml:space="preserve">
+    <value>水笔</value>
+  </data>
+  <data name="ToolLine" xml:space="preserve">
+    <value>直线</value>
+  </data>
+  <data name="ToolMarker" xml:space="preserve">
+    <value>马克笔</value>
+  </data>
+  <data name="ToolOilBrush" xml:space="preserve">
+    <value>油画笔</value>
+  </data>
+  <data name="ToolPencil" xml:space="preserve">
+    <value>铅笔</value>
+  </data>
+  <data name="ToolRectangle" xml:space="preserve">
+    <value>矩形</value>
+  </data>
+  <data name="ToolWatercolor" xml:space="preserve">
+    <value>水彩笔</value>
+  </data>
+  <data name="TppCorruptTile" xml:space="preserve">
+    <value>TPP 图块损坏。</value>
+  </data>
+  <data name="TppDuplicateManifest" xml:space="preserve">
+    <value>TPP 清单重复。</value>
+  </data>
+  <data name="TppEntryCorrupt" xml:space="preserve">
+    <value>{0} 已损坏（长度或校验值不符）。</value>
+  </data>
+  <data name="TppEntrySize" xml:space="preserve">
+    <value>{0} 大小无效。</value>
+  </data>
+  <data name="TppInvalidBackground" xml:space="preserve">
+    <value>TPP 底色无效。</value>
+  </data>
+  <data name="TppInvalidSize" xml:space="preserve">
+    <value>TPP 画布尺寸超出限制。</value>
+  </data>
+  <data name="TppInvalidTileCoordinates" xml:space="preserve">
+    <value>TPP 图块坐标无效或重复。</value>
+  </data>
+  <data name="TppInvalidTileSize" xml:space="preserve">
+    <value>TPP 图块大小无效。</value>
+  </data>
+  <data name="TppInvalidV1" xml:space="preserve">
+    <value>TPP v1 清单无效。</value>
+  </data>
+  <data name="TppMissingEntry" xml:space="preserve">
+    <value>TPP 缺少 {0}。</value>
+  </data>
+  <data name="TppMissingPng" xml:space="preserve">
+    <value>TPP 缺少 canvas.png。</value>
+  </data>
+  <data name="TppPngMismatch" xml:space="preserve">
+    <value>PNG 格式或尺寸与 TPP 清单不符。</value>
+  </data>
+  <data name="TppUnsupported" xml:space="preserve">
+    <value>不支持此 TPP 版本。</value>
+  </data>
+  <data name="UnloadProject" xml:space="preserve">
+    <value>卸载 TPP 文件</value>
+  </data>
+  <data name="UnsavedDescription" xml:space="preserve">
+    <value>画板有未保存的修改。请保存到 TPP，或放弃这次修改。</value>
+  </data>
+  <data name="Untitled" xml:space="preserve">
+    <value>未命名</value>
+  </data>
+  <data name="WaitForFileOperation" xml:space="preserve">
+    <value>请等当前文件操作完成后再更改权限。</value>
+  </data>
+  <data name="WicEncodeFailed" xml:space="preserve">
+    <value>Windows 图像编码器无法写入此格式或尺寸（0x{0:X8}）。</value>
+  </data>
+  <data name="WicNoRgb" xml:space="preserve">
+    <value>Windows 编码器不支持 24 位彩色输出。</value>
+  </data>
+  <data name="WidthLabel" xml:space="preserve">
+    <value>宽度 (_W)</value>
+  </data>
+  <data name="WidthPixelsLabel" xml:space="preserve">
+    <value>宽度（像素）(_W)</value>
+  </data>
+  <data name="WorkspaceDisplay" xml:space="preserve">
+    <value>MCP 文件工作目录：{0}</value>
+  </data>
+  <data name="WorkspacePickerTitle" xml:space="preserve">
+    <value>选择 MCP 可以写入的工作目录</value>
+  </data>
+  <data name="WorkspaceUpdated" xml:space="preserve">
+    <value>已更新 MCP 文件权限。</value>
+  </data>
+  <data name="ZoomIn" xml:space="preserve">
+    <value>放大</value>
+  </data>
+  <data name="ZoomLevel" xml:space="preserve">
+    <value>画布缩放比例</value>
+  </data>
+  <data name="ZoomOut" xml:space="preserve">
+    <value>缩小</value>
+  </data>
+  <data name="About" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <data name="AboutThanks" xml:space="preserve">
+    <value>感谢所有贡献者</value>
+  </data>
+  <data name="AboutFounder" xml:space="preserve">
+    <value>创始人：{0}</value>
+  </data>
+  <data name="AboutVersion" xml:space="preserve">
+    <value>版本：{0}</value>
+  </data>
+  <data name="AboutProjectLink" xml:space="preserve">
+    <value>项目主页： </value>
+  </data>
+  <data name="AboutLinkFailed" xml:space="preserve">
+    <value>无法打开项目主页</value>
+  </data>
+</root>
